@@ -1,0 +1,126 @@
+{
+  "books": {
+    "978-0-7432-7356-5": {
+      "isbn": "978-0-7432-7356-5",
+      "title": "The Da Vinci Code",
+      "author": "Dan Brown",
+      "publication_date": "2003",
+      "publisher": "Doubleday",
+      "pages": 454,
+      "genre": "Mystery/Thriller",
+      "description": "A mystery thriller novel that follows symbologist Robert Langdon and cryptologist Sophie Neveu as they investigate a murder in Paris's Louvre Museum.",
+      "price": 15.99,
+      "stock": 25
+    },
+    "978-0-06-112008-4": {
+      "isbn": "978-0-06-112008-4",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "publication_date": "1960",
+      "publisher": "J.B. Lippincott & Co.",
+      "pages": 281,
+      "genre": "Fiction",
+      "description": "A classic novel dealing with serious issues of rape and racial inequality through the eyes of a young girl in the American South.",
+      "price": 12.99,
+      "stock": 30
+    },
+    "978-0-547-92822-7": {
+      "isbn": "978-0-547-92822-7",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "publication_date": "1937",
+      "publisher": "George Allen & Unwin",
+      "pages": 310,
+      "genre": "Fantasy",
+      "description": "A fantasy novel about hobbit Bilbo Baggins' unexpected journey with dwarves to reclaim their mountain home from the dragon Smaug.",
+      "price": 14.99,
+      "stock": 20
+    },
+    "978-0-7432-4722-1": {
+      "isbn": "978-0-7432-4722-1",
+      "title": "Angels & Demons",
+      "author": "Dan Brown",
+      "publication_date": "2000",
+      "publisher": "Pocket Books",
+      "pages": 616,
+      "genre": "Mystery/Thriller",
+      "description": "Robert Langdon's first adventure involving the Illuminati and a plot against the Vatican.",
+      "price": 16.99,
+      "stock": 18
+    },
+    "978-0-553-29698-2": {
+      "isbn": "978-0-553-29698-2",
+      "title": "A Game of Thrones",
+      "author": "George R.R. Martin",
+      "publication_date": "1996",
+      "publisher": "Bantam Spectra",
+      "pages": 694,
+      "genre": "Fantasy",
+      "description": "The first book in the epic fantasy series A Song of Ice and Fire, set in the fictional continents of Westeros and Essos.",
+      "price": 18.99,
+      "stock": 15
+    },
+    "978-0-553-38168-0": {
+      "isbn": "978-0-553-38168-0",
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "publication_date": "2011",
+      "publisher": "Crown Publishing",
+      "pages": 369,
+      "genre": "Science Fiction",
+      "description": "A science fiction novel about an astronaut stranded on Mars and his struggle to survive.",
+      "price": 13.99,
+      "stock": 22
+    },
+    "978-0-316-01696-6": {
+      "isbn": "978-0-316-01696-6",
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "publication_date": "1951",
+      "publisher": "Little, Brown and Company",
+      "pages": 277,
+      "genre": "Fiction",
+      "description": "A coming-of-age story following teenager Holden Caulfield in New York City.",
+      "price": 11.99,
+      "stock": 28
+    },
+    "978-0-547-92833-3": {
+      "isbn": "978-0-547-92833-3",
+      "title": "The Lord of the Rings",
+      "author": "J.R.R. Tolkien",
+      "publication_date": "1954",
+      "publisher": "George Allen & Unwin",
+      "pages": 1216,
+      "genre": "Fantasy",
+      "description": "The epic fantasy trilogy following the journey to destroy the One Ring and defeat the Dark Lord Sauron.",
+      "price": 24.99,
+      "stock": 12
+    },
+    "978-1-4767-2675-1": {
+      "isbn": "978-1-4767-2675-1",
+      "title": "Gone Girl",
+      "author": "Gillian Flynn",
+      "publication_date": "2012",
+      "publisher": "Crown Publishing",
+      "pages": 419,
+      "genre": "Psychological Thriller",
+      "description": "A psychological thriller about a woman who disappears on her fifth wedding anniversary.",
+      "price": 14.99,
+      "stock": 24
+    },
+    "978-0-345-39180-3": {
+      "isbn": "978-0-345-39180-3",
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "author": "Douglas Adams",
+      "publication_date": "1979",
+      "publisher": "Pan Books",
+      "pages": 224,
+      "genre": "Science Fiction/Comedy",
+      "description": "A comedic science fiction series following Arthur Dent's adventures through space.",
+      "price": 12.99,
+      "stock": 19
+    }
+  },
+  "reviews": {},
+  "users": {}
+}
