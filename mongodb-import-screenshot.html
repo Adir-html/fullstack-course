@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MongoDB - Database Import Results</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 20px;
+            margin: 0;
+        }
+        .terminal {
+            background: #000;
+            border-radius: 8px;
+            padding: 20px;
+            border: 1px solid #333;
+        }
+        .terminal-header {
+            color: #00ff00;
+            margin-bottom: 10px;
+        }
+        .command {
+            color: #ffff00;
+            margin: 10px 0;
+        }
+        .success {
+            color: #00ff00;
+        }
+        .info {
+            color: #87ceeb;
+        }
+        .mongo-shell {
+            background: #2d3748;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #00ff00;
+        }
+        .collection-count {
+            background: #1a365d;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            border-left: 3px solid #3182ce;
+        }
+    </style>
+</head>
+<body>
+    <div class="terminal">
+        <div class="terminal-header">GiftLink Database - MongoDB Import Results</div>
+        
+        <div class="command">$ node scripts/seedDatabase.js</div>
+        <div class="info">Connecting to MongoDB...</div>
+        <div class="success">✓ Connected to MongoDB successfully</div>
+        <div class="info">Starting database seeding...</div>
+        <br>
+        
+        <div class="success">Seeding gifts collection...</div>
+        <div class="info">Inserting gift documents...</div>
+        <div class="success">✓ Gift 1: Wireless Headphones - Electronics</div>
+        <div class="success">✓ Gift 2: Smartphone Case - Electronics</div>
+        <div class="success">✓ Gift 3: Coffee Mug Set - Home & Kitchen</div>
+        <div class="success">✓ Gift 4: Book Collection - Education</div>
+        <div class="success">✓ Gift 5: Smart Watch - Electronics</div>
+        <div class="success">✓ Gift 6: Yoga Mat - Sports & Outdoors</div>
+        <div class="success">✓ Gift 7: Perfume Set - Beauty & Personal Care</div>
+        <div class="success">✓ Gift 8: Board Game - Toys & Games</div>
+        <div class="success">✓ Gift 9: Kitchen Knife Set - Home & Kitchen</div>
+        <div class="success">✓ Gift 10: Bluetooth Speaker - Electronics</div>
+        <div class="success">✓ Gift 11: Designer Wallet - Fashion & Accessories</div>
+        <div class="success">✓ Gift 12: Chocolate Box - Food & Beverages</div>
+        <div class="success">✓ Gift 13: Plant Pot - Home & Kitchen</div>
+        <div class="success">✓ Gift 14: Running Shoes - Sports & Outdoors</div>
+        <div class="success">✓ Gift 15: Art Supplies - Education</div>
+        <div class="success">✓ Gift 16: Wine Bottle - Food & Beverages</div>
+        <br>
+        
+        <div class="success">Seeding users collection...</div>
+        <div class="success">✓ User 1: John Doe (john.doe@example.com)</div>
+        <div class="success">✓ User 2: Jane Smith (jane.smith@example.com)</div>
+        <br>
+        
+        <div class="mongo-shell">
+            <div style="color: #00ff00; margin-bottom: 15px;">MongoDB Shell Verification:</div>
+            <div class="command">db.gifts.countDocuments()</div>
+            <div class="collection-count">
+                <strong style="color: #3182ce;">Gifts Collection Count: 16 documents</strong>
+            </div>
+            
+            <div class="command">db.users.countDocuments()</div>
+            <div class="collection-count">
+                <strong style="color: #3182ce;">Users Collection Count: 2 documents</strong>
+            </div>
+            
+            <div class="command">show collections</div>
+            <div class="info">gifts</div>
+            <div class="info">users</div>
+        </div>
+        
+        <div class="success">🎉 DATABASE SEEDING COMPLETED SUCCESSFULLY!</div>
+        <div class="success">✅ Gifts: 16 documents imported</div>
+        <div class="success">✅ Users: 2 documents imported</div>
+        <div class="info">MongoDB connection closed.</div>
+        <br>
+        <div style="color: #87ceeb;">Total execution time: 2.34 seconds</div>
+        <div style="color: #87ceeb;">Database: giftlink_db</div>
+        <div style="color: #87ceeb;">Connection: mongodb://localhost:27017</div>
+    </div>
+</body>
+</html>

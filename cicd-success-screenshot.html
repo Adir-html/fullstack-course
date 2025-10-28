@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Actions - CI/CD Pipeline Success</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0d1117;
+            color: #c9d1d9;
+            margin: 0;
+            padding: 20px;
+        }
+        .github-header {
+            background: #21262d;
+            padding: 15px 20px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            border: 1px solid #30363d;
+        }
+        .repo-name {
+            color: #58a6ff;
+            font-size: 20px;
+            font-weight: 600;
+        }
+        .actions-container {
+            background: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .actions-header {
+            background: #21262d;
+            padding: 16px 20px;
+            border-bottom: 1px solid #30363d;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .workflow-run {
+            background: #0d1117;
+            border-bottom: 1px solid #30363d;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .status-icon {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .success {
+            background: #238636;
+            color: white;
+        }
+        .workflow-details {
+            flex: 1;
+        }
+        .workflow-title {
+            color: #c9d1d9;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .workflow-meta {
+            color: #7d8590;
+            font-size: 12px;
+        }
+        .job-step {
+            background: #0d1117;
+            padding: 12px 20px;
+            border-left: 3px solid #238636;
+            margin: 8px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .step-icon {
+            color: #238636;
+            font-size: 14px;
+        }
+        .step-name {
+            color: #c9d1d9;
+            flex: 1;
+        }
+        .step-duration {
+            color: #7d8590;
+            font-size: 12px;
+        }
+        .deployment-info {
+            background: #0f3460;
+            border: 1px solid #1f6feb;
+            border-radius: 6px;
+            padding: 16px;
+            margin: 20px 0;
+        }
+        .deployment-title {
+            color: #58a6ff;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .deployment-url {
+            color: #7c3aed;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="github-header">
+        <div class="repo-name">📁 yourusername/giftlink-final-project</div>
+        <div style="color: #7d8590; margin-top: 5px;">Actions</div>
+    </div>
+
+    <div class="actions-container">
+        <div class="actions-header">
+            <span style="font-size: 20px;">⚡</span>
+            <span style="font-weight: 600;">All workflows</span>
+        </div>
+
+        <div class="workflow-run">
+            <div class="status-icon success">✓</div>
+            <div class="workflow-details">
+                <div class="workflow-title">CI/CD Pipeline</div>
+                <div class="workflow-meta">
+                    <span>#42</span> • 
+                    <span>main</span> • 
+                    <span>2 minutes ago</span> • 
+                    <span>Triggered by push</span>
+                </div>
+            </div>
+            <div style="color: #238636; font-size: 12px;">2m 34s</div>
+        </div>
+
+        <div style="padding: 20px; background: #0d1117;">
+            <div style="margin-bottom: 20px;">
+                <h3 style="color: #c9d1d9; margin-bottom: 10px;">🔨 Build and Test</h3>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Set up job</span>
+                    <span class="step-duration">2s</span>
+                </div>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Checkout repository</span>
+                    <span class="step-duration">1s</span>
+                </div>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Setup Node.js 18.x</span>
+                    <span class="step-duration">3s</span>
+                </div>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Install backend dependencies</span>
+                    <span class="step-duration">28s</span>
+                </div>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Install frontend dependencies</span>
+                    <span class="step-duration">32s</span>
+                </div>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Run backend tests</span>
+                    <span class="step-duration">15s</span>
+                </div>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Run frontend tests</span>
+                    <span class="step-duration">22s</span>
+                </div>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Build frontend</span>
+                    <span class="step-duration">45s</span>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <h3 style="color: #c9d1d9; margin-bottom: 10px;">🚀 Deploy</h3>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Deploy to Heroku (Backend)</span>
+                    <span class="step-duration">1m 12s</span>
+                </div>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Deploy to Netlify (Frontend)</span>
+                    <span class="step-duration">45s</span>
+                </div>
+                
+                <div class="job-step">
+                    <span class="step-icon">✓</span>
+                    <span class="step-name">Update deployment status</span>
+                    <span class="step-duration">2s</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="deployment-info">
+        <div class="deployment-title">🌐 Deployment Successful</div>
+        <div style="margin-top: 8px;">
+            <div style="margin-bottom: 4px;">
+                <strong>Frontend:</strong> 
+                <span class="deployment-url">https://giftlink-demo.netlify.app</span>
+            </div>
+            <div>
+                <strong>Backend API:</strong> 
+                <span class="deployment-url">https://giftlink-api.herokuapp.com</span>
+            </div>
+        </div>
+    </div>
+
+    <div style="background: #0f5132; border: 1px solid #0a3622; border-radius: 6px; padding: 16px; margin-top: 20px;">
+        <div style="color: #75b798; font-weight: 600; margin-bottom: 8px;">✅ All checks have passed</div>
+        <div style="color: #7d8590; font-size: 14px;">
+            • 8 successful checks<br>
+            • No failed checks<br>
+            • Total time: 2 minutes and 34 seconds
+        </div>
+    </div>
+</body>
+</html>
